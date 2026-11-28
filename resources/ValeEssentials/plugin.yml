@@ -1,0 +1,82 @@
+name: ValeEssentials
+version: 1.0.0
+main: com.breadsmp.valenessentials.ValeEssentialsPlugin
+api-version: '1.19'
+authors: [BreadSMP]
+description: 'Configurable all-in-one player utilities: TPA, trade, RTP, homes, warps, and spawn.'
+commands:
+  valeessentials:
+    description: ValeEssentials help and administration
+    usage: /valeessentials <help|reload|toggle>
+    aliases: [ve, vale]
+  tpa:
+    description: Request to teleport to another player
+    usage: /tpa <player>
+  tpahere:
+    description: Request another player to teleport to you
+    usage: /tpahere <player>
+  tpaccept:
+    description: Accept a teleport request
+    usage: /tpaccept
+    aliases: [tpyes]
+  tpdeny:
+    description: Deny a teleport request
+    usage: /tpdeny
+    aliases: [tpno]
+  trade:
+    description: Open a secure player trade menu
+    usage: /trade <player>
+  rtp:
+    description: Open the random teleport menu or join the RTP pool
+    usage: /rtp [pool|pool leave|pool status]
+  sethome:
+    description: Set a personal home
+    usage: /sethome [name]
+  home:
+    description: Teleport to a personal home
+    usage: /home [name]
+  delhome:
+    description: Delete a personal home
+    usage: /delhome [name]
+  homes:
+    description: List personal homes
+    usage: /homes
+  setwarp:
+    description: Set a public warp
+    usage: /setwarp <name>
+  warp:
+    description: Teleport to a public warp
+    usage: /warp <name>
+  delwarp:
+    description: Delete a public warp
+    usage: /delwarp <name>
+  warps:
+    description: List public warps
+    usage: /warps
+  spawn:
+    description: Teleport to server spawn
+    usage: /spawn
+  setspawn:
+    description: Set server spawn
+    usage: /setspawn
+permissions:
+  valeessentials.use.tpa:
+    default: true
+  valeessentials.use.trade:
+    default: true
+  valeessentials.use.rtp:
+    default: true
+  valeessentials.use.homes:
+    default: true
+  valeessentials.use.warps:
+    default: true
+  valeessentials.use.spawn:
+    default: true
+  valeessentials.admin:
+    default: op
+  valeessentials.admin.warps:
+    default: op
+  valeessentials.admin.spawn:
+    default: op
+  valeessentials.rtp.pool:
+    default: true

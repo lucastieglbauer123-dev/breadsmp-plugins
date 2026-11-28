@@ -1,0 +1,39 @@
+storage:
+  type: sqlite
+  file: data.db
+gameplay:
+  starting-hearts: 10
+  starting-max-hearts: 10
+  min-hearts: 1
+  max-hearts: 40
+  hearts-stolen-per-kill: 2
+  protected-worlds: [spawn]
+free:
+  max-hearts: 12
+  hearts-stolen-per-kill: 1
+  max-withdraw: 1
+  max-gift: 1
+premium:
+  max-withdraw: 16
+  max-gift: 8
+items:
+  heart-name: '<red>Heart Fragment'
+cooldowns:
+  withdraw-seconds: 30
+  consume-heart-seconds: 2
+  gift-seconds: 30
+leaderboard:
+  size-free: 5
+  size-premium: 50
+broadcasts:
+  public-kill-message: '<red>{victim} lost {amount} heart(s) to {killer}.'
+  elimination-message: '<dark_red>{victim} has been eliminated.'
+integrations:
+  discord-webhook: ''
+messages:
+  cooldown: '<yellow>Wait {seconds}s before using that again.'
+  premium-only: '<yellow>This option requires BreadPass premium.'
+  invalid-amount: '<red>Enter a valid amount.'
+  reload: '<green>Configuration reloaded.'
+  stats: '<gray>Hearts: <white>{current}<gray>/<white>{maximum}'
+  revival-item-required: '<yellow>Free mode requires a crafted Revival Beacon to revive another player.'

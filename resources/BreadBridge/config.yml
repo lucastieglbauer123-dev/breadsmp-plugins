@@ -1,0 +1,11 @@
+bridge:
+  # Use the public HTTPS base URL of the breads bot, without a trailing slash.
+  base-url: ''
+  secret: ''
+  invite-url: 'https://discord.gg/Ynzgauq5rj'
+  poll-ticks: 40
+  heartbeat-ticks: 200
+verification:
+  enforce: true
+  code-expiry-seconds: 900
+  kick-after-seconds: 120

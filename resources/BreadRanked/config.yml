@@ -1,0 +1,28 @@
+storage:
+  type: sqlite
+  file: ranked.db
+rating:
+  starting-elo: 1000
+  minimum-elo: 0
+  k-factor: 32
+  repeat-kill-protection-seconds: 30
+seasons:
+  id: season-1
+  ends-at: '2026-12-31T23:59:59Z'
+matchmaking:
+  queue-cooldown-seconds: 10
+kits:
+  default: sword
+  available: [crystal, sword, axe, mace, spear, nethpot, uhc]
+free:
+  kits: [sword]
+  queue-cooldown-seconds: 20
+premium:
+  queue-cooldown-seconds: 10
+leaderboard:
+  size-free: 5
+  size-premium: 100
+broadcasts:
+  public-match-result: '<yellow>{winner} defeated {loser} <gray>(+{elo}/-{elo_loss})'
+integrations:
+  discord-webhook: ''

@@ -1,0 +1,23 @@
+storage:
+  type: sqlite
+  file: duels.db
+requests:
+  send-cooldown-seconds: 10
+  expiry-seconds: 60
+free:
+  kits: [sword]
+  request-cooldown-seconds: 20
+match:
+  countdown-seconds: 5
+  prevent-commands: true
+  best-of: 1
+kits:
+  enabled: [crystal, netherite, axe, sword, mace, uhc]
+  default: sword
+leaderboard:
+  size-free: 5
+  size-premium: 50
+broadcasts:
+  result: '<yellow>{winner} defeated {loser} in a duel.'
+integrations:
+  discord-webhook: ''

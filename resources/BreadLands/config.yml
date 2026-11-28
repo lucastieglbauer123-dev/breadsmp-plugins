@@ -1,0 +1,29 @@
+storage:
+  type: sqlite
+  file: lands.db
+claiming:
+  max-claims-per-player: 8
+  max-claim-width-blocks: 16
+  max-claim-length-blocks: 16
+  claim-cooldown-seconds: 10
+free:
+  max-claims-per-player: 1
+  max-trusted-per-claim: 1
+  claim-cooldown-seconds: 30
+premium:
+  max-trusted-per-claim: 25
+worlds:
+  disabled: [world_nether, world_the_end]
+protection:
+  block-break: true
+  block-place: true
+  container-access: true
+  explosions: true
+  pistons: true
+leaderboard:
+  size-free: 5
+  size-premium: 100
+broadcasts:
+  claim: '<green>{owner} claimed {area} chunk(s).'
+integrations:
+  discord-webhook: ''

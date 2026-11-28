@@ -1,0 +1,21 @@
+name: BreadSteal
+version: 1.2.0
+main: com.breadsmp.breadsteal.BreadStealPlugin
+api-version: '1.19'
+authors: [BreadSMP]
+description: LifeSteal heart economy with free and BreadPass premium tiers.
+softdepend: [BreadPass, PlaceholderAPI, ProtocolLib, Packetevents]
+commands:
+  breadsteal: {description: BreadSteal help, usage: /breadsteal}
+  hearts: {description: Show hearts, usage: /hearts}
+  withdrawheart: {description: Withdraw heart items, usage: "/withdrawheart [amount]"}
+  revive: {description: Revive a player, usage: /revive <player>}
+  gift: {description: Transfer hearts to another player, usage: /gift <player> <hearts>}
+  sethearts: {description: Set player hearts, usage: /sethearts <player> <amount>, permission: breadsmp.breadsteal.admin.sethearts}
+permissions:
+  breadsmp.breadsteal.use: {default: true}
+  breadsmp.breadsteal.hearts: {default: true}
+  breadsmp.breadsteal.withdraw: {default: true}
+  breadsmp.breadsteal.revive: {default: true}
+  breadsmp.breadsteal.top: {default: true}
+  breadsmp.breadsteal.admin.sethearts: {default: op}

@@ -1,0 +1,15 @@
+name: BreadRanked
+version: 1.2.0
+main: com.breadsmp.breadranked.BreadRankedPlugin
+api-version: '1.19'
+authors: [BreadSMP]
+description: ELO ranks and seasons for SMP combat.
+softdepend: [BreadPass, PlaceholderAPI, BreadDuel, ProtocolLib, Packetevents]
+commands:
+  rank: {description: Show a ranked profile, usage: "/rank [player]"}
+  ranked: {description: Ranked commands, usage: /ranked <top|season|queue>}
+permissions:
+  breadsmp.ranked.rank: {default: true}
+  breadsmp.ranked.top: {default: true}
+  breadsmp.ranked.queue: {default: true}
+  breadsmp.ranked.admin: {default: op}

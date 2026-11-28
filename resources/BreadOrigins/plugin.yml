@@ -1,0 +1,18 @@
+name: BreadOrigins
+version: 1.2.0
+main: com.breadsmp.breadorigins.BreadOriginsPlugin
+api-version: '1.19'
+authors: [BreadSMP]
+description: Persistent Origins-style player races and abilities.
+softdepend: [BreadPass, PlaceholderAPI, ProtocolLib, Packetevents]
+commands:
+  origin: {description: Show and choose an origin, usage: /origin <menu|choose|random|ability>}
+  origins: {description: List origins, usage: /origins list}
+permissions:
+  breadsmp.origins.view: {default: true}
+  breadsmp.origins.choose: {default: true}
+  breadsmp.origins.menu: {default: true}
+  breadsmp.origins.random: {default: true}
+  breadsmp.origins.admin.set: {default: op}
+  breadsmp.origins.admin.reset: {default: op}
+  breadsmp.origins.admin.reload: {default: op}

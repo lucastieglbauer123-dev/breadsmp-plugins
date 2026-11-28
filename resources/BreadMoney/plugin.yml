@@ -1,0 +1,21 @@
+name: BreadMoney
+version: 1.2.0
+main: com.breadsmp.breadmoney.BreadMoneyPlugin
+api-version: '1.19'
+authors: [BreadSMP]
+description: Physical cash economy with inflation-ready storage.
+softdepend: [BreadPass, PlaceholderAPI, Vault, ProtocolLib, Packetevents]
+commands:
+  balance: {description: Show a balance, usage: "/balance [player]"}
+  pay: {description: Pay a player, usage: /pay <player> <amount>}
+  cash: {description: Withdraw physical cash, usage: /cash <amount>}
+  deposit: {description: Deposit physical cash, usage: /deposit}
+  baltop: {description: Show richest players, usage: /baltop}
+  money: {description: Admin economy controls, usage: /money admin <give|take|set> <player> <amount>}
+permissions:
+  breadsmp.money.balance: {default: true}
+  breadsmp.money.pay: {default: true}
+  breadsmp.money.cash: {default: true}
+  breadsmp.money.deposit: {default: true}
+  breadsmp.money.baltop: {default: true}
+  breadsmp.money.admin: {default: op}

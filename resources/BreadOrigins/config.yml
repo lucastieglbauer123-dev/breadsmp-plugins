@@ -1,0 +1,66 @@
+storage:
+  type: sqlite
+  file: origins.db
+selection:
+  require-choice-on-first-join: true
+  change-cooldown-hours: 72
+  free-origin-limit: 3
+free:
+  origins: [human, avian, merling]
+origins:
+  human:
+    display-name: '<yellow>Human'
+    description: '<gray>Balanced and adaptable.'
+    passive:
+      type: none
+  avian:
+    display-name: '<aqua>Avian'
+    description: '<gray>Fast in the air, fragile underground.'
+    passive:
+      type: slow-fall
+      amplifier: 0
+  merling:
+    display-name: '<blue>Merling'
+    description: '<gray>Thrives in water but needs hydration.'
+    passive:
+      type: water-breathing
+  enderian:
+    display-name: '<dark_purple>Enderian'
+    description: '<gray>Can blink farther but fears water.'
+    passive:
+      type: ender-sight
+  titan:
+    display-name: '<red>Titan'
+    description: '<gray>Strong and durable but slow.'
+    passive:
+      type: attribute
+  fox:
+    display-name: '<gold>Fox'
+    description: '<gray>Quick on its feet, but fragile in combat.'
+    passive:
+      type: speed
+    negative:
+      type: weakness
+  phantom:
+    display-name: '<dark_gray>Phantom'
+    description: '<gray>Moves unseen for short bursts, but tires quickly.'
+    passive:
+      type: ender-sight
+    negative:
+      type: hunger
+  salamander:
+    display-name: '<red>Salamander'
+    description: '<gray>At home in lava, slowed by cold water.'
+    passive:
+      type: fire-resistance
+    negative:
+      type: slowness
+gui:
+  title: '<dark_purple>Select your origin'
+leaderboard:
+  size-free: 5
+  size-premium: 100
+broadcasts:
+  selection: '<light_purple>{player} chose {origin}.'
+integrations:
+  discord-webhook: ''

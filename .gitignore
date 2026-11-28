@@ -1,0 +1,20 @@
+build/dependencies/
+build/classes-*/
+build/pack-generator-classes/
+build/server-test*/
+build/compatibility-tests/
+build/kmk-smoke-*/
+build/paper-*.jar
+resource-packs/
+build/output/*.jar
+build/output/*.zip
+
+# Local secrets, game data, and compiled artifacts
+.env
+.env.*
+!.env.example
+*.db
+*.log
+*.class
+*.jar
+*.zip

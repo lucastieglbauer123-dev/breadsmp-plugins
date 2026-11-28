@@ -1,0 +1,17 @@
+name: BreadAnarchy
+version: 1.2.0
+main: com.breadsmp.breadanarchy.BreadAnarchyPlugin
+api-version: '1.19'
+authors: [BreadSMP]
+description: Anarchy events with auditable activity tracking.
+softdepend: [BreadPass, PlaceholderAPI, CoreProtect, ProtocolLib, Packetevents]
+commands:
+  anarchy: {description: Anarchy status, events, bounties, and logs, usage: /anarchy <status|events|event|log|rollback|bounty>}
+permissions:
+  breadsmp.anarchy.status: {default: true}
+  breadsmp.anarchy.events: {default: true}
+  breadsmp.anarchy.log: {default: op}
+  breadsmp.anarchy.bounty: {default: true}
+  breadsmp.anarchy.admin.events: {default: op}
+  breadsmp.anarchy.admin.rollback: {default: op}
+  breadsmp.anarchy.admin.reload: {default: op}

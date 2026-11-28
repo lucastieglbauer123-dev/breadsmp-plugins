@@ -1,0 +1,13 @@
+name: BreadBridge
+version: 0.1.0
+main: com.breadsmp.breadbridge.BreadBridgePlugin
+api-version: '1.21'
+authors: [BreadSMP]
+description: Secure Paper bridge for BreadSMP account verification, status, and Discord chat.
+commands:
+  bbridge:
+    description: BreadSMP bridge administration.
+    usage: /bbridge <status|reload>
+permissions:
+  breadsmp.bridge.admin:
+    default: op

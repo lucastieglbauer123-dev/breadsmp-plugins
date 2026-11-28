@@ -1,0 +1,11 @@
+ignore-worlds: []
+
+bridge:
+  # Public HTTPS URL of the Valen bot, without a trailing slash.
+  base-url: ''
+  # Use a new random 32+ byte secret shared only with the bot.
+  secret: ''
+  # Discord guild ID used by /refund setup on the Valen bot.
+  guild-id: ''
+  poll-ticks: 40
+  retry-ticks: 1200

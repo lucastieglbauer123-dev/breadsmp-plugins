@@ -1,0 +1,33 @@
+storage:
+  type: sqlite
+  file: anarchy.db
+tracking:
+  enabled: true
+  retention-days: 14
+free:
+  max-homes: 1
+  max-bounty: 500.0
+premium:
+  max-homes: 5
+  max-bounty: 1000000.0
+chaos-events:
+  enabled: true
+  interval-minutes: 60
+  events:
+    meteor-shower:
+      duration-seconds: 30
+    mob-rush:
+      duration-seconds: 45
+    unstable-gravity:
+      duration-seconds: 20
+    double-drops:
+      duration-seconds: 120
+bounties:
+  minimum: 100.0
+leaderboard:
+  size-free: 5
+  size-premium: 100
+broadcasts:
+  event-start: '<red>Chaos event {event} started at {location}.'
+integrations:
+  discord-webhook: ''

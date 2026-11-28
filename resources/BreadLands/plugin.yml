@@ -1,0 +1,17 @@
+name: BreadLands
+version: 1.2.0
+main: com.breadsmp.breadlands.BreadLandsPlugin
+api-version: '1.19'
+authors: [BreadSMP]
+description: Chunk-safe EarthSMP land claims and map-ready ownership.
+softdepend: [BreadPass, PlaceholderAPI, BreadMoney, Vault, Dynmap, BlueMap, ProtocolLib, Packetevents]
+commands:
+  land: {description: Manage land, usage: /land <claim|unclaim|trust|flag|map|info>}
+  lands: {description: Land leaderboard, usage: /lands top}
+permissions:
+  breadsmp.lands.claim: {default: true}
+  breadsmp.lands.unclaim: {default: true}
+  breadsmp.lands.trust: {default: true}
+  breadsmp.lands.flag: {default: true}
+  breadsmp.lands.map: {default: true}
+  breadsmp.lands.admin: {default: op}

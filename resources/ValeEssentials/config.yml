@@ -1,0 +1,57 @@
+features:
+  tpa:
+    enabled: true
+    request-expiry-seconds: 60
+    request-cooldown-seconds: 10
+  trade:
+    enabled: true
+  rtp:
+    enabled: true
+    cooldown-seconds: 60
+    warmup-seconds: 2
+    gui-title: '<dark_aqua>Random Teleport'
+    worlds: [world, world_nether, world_the_end]
+    dimensions:
+      overworld: true
+      nether: false
+      end: false
+    world-settings:
+      world:
+        min-radius: 100
+        max-radius: 5000
+        attempts: 16
+        center-x: 0
+        center-z: 0
+      world_nether:
+        min-radius: 80
+        max-radius: 2500
+        attempts: 16
+        center-x: 0
+        center-z: 0
+      world_the_end:
+        min-radius: 80
+        max-radius: 2500
+        attempts: 16
+        center-x: 0
+        center-z: 0
+    pool:
+      enabled: true
+      world: world
+      min-players: 2
+      max-players: 8
+      countdown-seconds: 10
+      spread-radius: 10
+      warmup-seconds: 2
+      cooldown-seconds: 60
+  homes:
+    enabled: true
+    max-per-player: 3
+  warps:
+    enabled: true
+  spawn:
+    enabled: true
+    warmup-seconds: 3
+
+teleport:
+  warmup-seconds: 2
+  cancel-on-move: true

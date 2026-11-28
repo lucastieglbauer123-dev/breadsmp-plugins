@@ -1,0 +1,21 @@
+name: KissMarryKill
+version: 1.0.0
+main: com.breadsmp.kmk.KissMarryKillPlugin
+api-version: '1.19'
+authors: [BreadSMP]
+description: Three prompts, fifteen seconds, and consequences that stick.
+commands:
+  kmk:
+    description: Start a KissMarryKill round or manage your pool and streak
+    usage: /kmk [streak|pool <name>|compass [player]|reload]
+    aliases: [kissmarrykill]
+permissions:
+  kmk.use:
+    description: Start KissMarryKill rounds
+    default: true
+  kmk.pool:
+    description: Choose a KissMarryKill pool
+    default: true
+  kmk.admin:
+    description: Give Fate Compasses and reload the plugin configuration
+    default: op

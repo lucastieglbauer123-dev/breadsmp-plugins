@@ -1,0 +1,13 @@
+name: ValeRefunds
+version: 1.0.0
+main: com.breadsmp.valerefunds.ValeRefundsPlugin
+api-version: '1.19'
+authors: [BreadSMP]
+description: Persistent death-refund cases with optional signed Discord approvals.
+commands:
+  refund:
+    description: View, claim, and manage death-refund cases.
+    usage: /refund <status|claim|list|view|approve|deny>
+permissions:
+  vale.refund.staff:
+    default: op

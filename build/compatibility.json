@@ -1,0 +1,26 @@
+[
+  {
+    "version": "26.3",
+    "build": 257,
+    "java": 25,
+    "paperApi": "26.3.build.257",
+    "serverUrl": "https://fill-data.papermc.io/v1/objects/64a5bd44910cb982b2648e9a35036cc95a6de4d561e15812aecf5411f84f7b01/paper-26.3-257.jar",
+    "resourcePackMajor": 97
+  },
+  {
+    "version": "26.2",
+    "build": 135,
+    "java": 25,
+    "paperApi": "26.2.build.135",
+    "serverUrl": "https://fill-data.papermc.io/v1/objects/ef3dbc68b013deafdbbee3bebf1ba351671ebcda94a8f136809b7532d5ba2fe1/paper-26.2-135.jar",
+    "resourcePackMajor": 88
+  },
+  {
+    "version": "1.21.11",
+    "build": 132,
+    "java": 21,
+    "paperApi": "1.21.11-R0.1-SNAPSHOT",
+    "serverUrl": "https://fill-data.papermc.io/v1/objects/5ffef465eeeb5f2a3c23a24419d97c51afd7dbb4923ff42df9a3f58bba1ccfba/paper-1.21.11-132.jar",
+    "resourcePackMajor": 75
+  }
+]

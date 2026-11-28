@@ -1,0 +1,406 @@
+# Players can change their own pool with /kmk pool <name>.
+default-pool: easy
+# Round length is clamped to 1-300 seconds. Cooldowns are clamped to 30 days.
+round-seconds: 15
+timeout-choice: kiss
+cooldown-seconds: 600
+disabled-worlds: ["event-lobby"]
+
+# Set type to none, item, or levels. Costs are taken when the round opens.
+cost:
+  type: none
+  amount: 1
+  material: EMERALD
+
+compass:
+  consume-on-use: false
+
+companions:
+  health-multiplier: 1.5
+  damage-multiplier: 1.25
+
+streak:
+  # Every three completed kill rounds adds 0.25x to Kiss rewards, up to 3x.
+  kiss-bonus-every: 3
+  kiss-bonus-step: 0.25
+  kiss-multiplier-cap: 3.0
+  rare-loot-base-chance: 0.10
+  rare-loot-step: 0.03
+  rare-loot-cap: 0.75
+
+pools:
+  easy:
+    name: Easy
+  hard:
+    name: Hard
+  chaos:
+    name: Chaos
+
+# Each prompt defines all three outcomes. Entity names accept namespaced keys
+# when a server API registers them. Add prompts and tag every pool with 3+ entries.
+prompts:
+  blaze:
+    kind: mob
+    name: Blaze
+    description: "A little heat, a lot of fire."
+    icon: BLAZE_ROD
+    pools: [easy, hard, chaos]
+    kiss:
+      effects:
+        - {type: FIRE_RESISTANCE, seconds: 180, amplifier: 0}
+      items: []
+      xp: 0
+    marry:
+      companion: blaze
+      items: []
+      effects: []
+    kill:
+      entity: blaze
+      health-multiplier: 1.8
+      damage-multiplier: 1.25
+      lifetime-seconds: 240
+      items:
+        - {material: BLAZE_ROD, amount: 3}
+      rare-items:
+        - {material: BLAZE_ROD, amount: 12}
+      xp: 20
+
+  iron_golem:
+    kind: mob
+    name: Iron Golem
+    description: "Built to protect a village."
+    icon: IRON_BLOCK
+    pools: [easy, hard, chaos]
+    kiss:
+      effects:
+        - {type: RESISTANCE, seconds: 90, amplifier: 1}
+      items:
+        - {material: GOLDEN_APPLE, amount: 4}
+      xp: 0
+    marry:
+      companion: iron_golem
+      items: []
+      effects: []
+    kill:
+      entity: iron_golem
+      health-multiplier: 1.6
+      damage-multiplier: 1.4
+      lifetime-seconds: 300
+      items:
+        - {material: IRON_INGOT, amount: 12}
+      rare-items:
+        - {material: GOLDEN_APPLE, amount: 4}
+      xp: 30
+
+  skeleton:
+    kind: mob
+    name: Skeleton
+    description: "It picked up a bow and has opinions."
+    icon: BONE
+    pools: [easy, hard, chaos]
+    kiss:
+      effects:
+        - {type: SPEED, seconds: 90, amplifier: 0}
+      items:
+        - {material: ARROW, amount: 16}
+      xp: 0
+    marry:
+      companion: skeleton
+      helmet: IRON_HELMET
+      main-hand: BOW
+      enchantment: power
+      enchantment-level: 3
+      items: []
+      effects: []
+    kill:
+      entity: skeleton
+      health-multiplier: 2.0
+      damage-multiplier: 1.5
+      lifetime-seconds: 240
+      items:
+        - {material: ARROW, amount: 24}
+        - {material: BONE, amount: 8}
+      rare-items:
+        - {material: BOW, amount: 1}
+      xp: 18
+
+  witch:
+    kind: mob
+    name: Witch
+    description: "Knows a potion for most things."
+    icon: POTION
+    pools: [easy, hard, chaos]
+    kiss:
+      effects:
+        - {type: REGENERATION, seconds: 35, amplifier: 0}
+      items:
+        - {material: HONEY_BOTTLE, amount: 2}
+      xp: 0
+    marry:
+      companion: witch
+      items: []
+      effects: []
+      on-owner-hit:
+        - {type: REGENERATION, seconds: 5, amplifier: 0}
+    kill:
+      entity: witch
+      health-multiplier: 2.0
+      damage-multiplier: 1.25
+      lifetime-seconds: 240
+      items:
+        - {material: GLOWSTONE_DUST, amount: 8}
+      rare-items:
+        - {material: TOTEM_OF_UNDYING, amount: 1}
+      xp: 25
+
+  creeper:
+    kind: mob
+    name: Creeper
+    description: "A quiet friend with a loud reputation."
+    icon: GUNPOWDER
+    pools: [easy, hard, chaos]
+    kiss:
+      effects:
+        - {type: SPEED, seconds: 60, amplifier: 1}
+      items:
+        - {material: GUNPOWDER, amount: 8}
+      xp: 0
+    marry:
+      companion: creeper
+      items:
+        - {material: GUNPOWDER, amount: 4}
+      effects: []
+      passive-drop: GUNPOWDER
+      passive-drop-seconds: 60
+      scares: [SKELETON]
+      scare-radius: 12
+    kill:
+      entity: creeper
+      health-multiplier: 2.0
+      damage-multiplier: 1.2
+      lifetime-seconds: 180
+      items:
+        - {material: GUNPOWDER, amount: 12}
+      rare-items:
+        - {material: TNT, amount: 8}
+      xp: 16
+
+  enderman:
+    kind: mob
+    name: Enderman
+    description: "Keep your eyes on the ground."
+    icon: ENDER_PEARL
+    pools: [easy, hard, chaos]
+    kiss:
+      effects:
+        - {type: NIGHT_VISION, seconds: 120, amplifier: 0}
+      items:
+        - {material: ENDER_PEARL, amount: 2}
+      xp: 0
+    marry:
+      companion: enderman
+      items: []
+      effects: []
+    kill:
+      entity: enderman
+      health-multiplier: 2.0
+      damage-multiplier: 1.5
+      lifetime-seconds: 240
+      items:
+        - {material: ENDER_PEARL, amount: 8}
+      rare-items:
+        - {material: ENDER_PEARL, amount: 32}
+      xp: 25
+
+  warden:
+    kind: mob
+    name: Warden
+    description: "The ground remembers every sound."
+    icon: SCULK_SHRIEKER
+    pools: [hard, chaos]
+    kiss:
+      effects:
+        - {type: NIGHT_VISION, seconds: 120, amplifier: 0}
+        - {type: SPEED, seconds: 60, amplifier: 1}
+      items: []
+      xp: 0
+    marry:
+      companion: warden
+      items: []
+      effects: []
+    kill:
+      entity: warden
+      health-multiplier: 1.35
+      damage-multiplier: 1.15
+      lifetime-seconds: 300
+      items:
+        - {material: ECHO_SHARD, amount: 4}
+      rare-items:
+        - {material: NETHERITE_INGOT, amount: 1}
+      xp: 60
+
+  ravager:
+    kind: mob
+    name: Ravager
+    description: "It does not do subtle."
+    icon: RAVAGER_SPAWN_EGG
+    pools: [hard, chaos]
+    kiss:
+      effects:
+        - {type: ABSORPTION, seconds: 90, amplifier: 1}
+      items: []
+      xp: 0
+    marry:
+      companion: ravager
+      items: []
+      effects: []
+    kill:
+      entity: ravager
+      health-multiplier: 1.7
+      damage-multiplier: 1.35
+      lifetime-seconds: 300
+      items:
+        - {material: EMERALD, amount: 12}
+      rare-items:
+        - {material: TOTEM_OF_UNDYING, amount: 1}
+      xp: 45
+
+  wither_skeleton:
+    kind: mob
+    name: Wither Skeleton
+    description: "A bad omen with a stone sword."
+    icon: WITHER_SKELETON_SKULL
+    pools: [hard, chaos]
+    kiss:
+      effects:
+        - {type: STRENGTH, seconds: 75, amplifier: 0}
+      items:
+        - {material: COAL, amount: 12}
+      xp: 0
+    marry:
+      companion: wither_skeleton
+      helmet: IRON_HELMET
+      main-hand: STONE_SWORD
+      items: []
+      effects: []
+    kill:
+      entity: wither_skeleton
+      health-multiplier: 2.2
+      damage-multiplier: 1.5
+      lifetime-seconds: 300
+      items:
+        - {material: COAL, amount: 16}
+      rare-items:
+        - {material: WITHER_SKELETON_SKULL, amount: 1}
+      xp: 35
+
+  diamond_block:
+    kind: item
+    name: Diamond Block
+    description: "A little wealth never hurt."
+    icon: DIAMOND_BLOCK
+    pools: [easy, chaos]
+    kiss:
+      effects: []
+      items:
+        - {material: DIAMOND_BLOCK, amount: 1}
+      xp: 0
+    marry:
+      items:
+        - {material: DIAMOND_CHESTPLATE, amount: 1}
+      effects: []
+    kill:
+      entity: vindicator
+      health-multiplier: 2.0
+      damage-multiplier: 1.5
+      lifetime-seconds: 240
+      items:
+        - {material: DIAMOND, amount: 12}
+      rare-items:
+        - {material: DIAMOND_BLOCK, amount: 3}
+      xp: 28
+
+  dappled_forest:
+    kind: event
+    name: Dappled Forest
+    description: "A patch of bright leaves, then a low growl."
+    icon: OAK_LEAVES
+    pools: [easy, chaos]
+    kiss:
+      effects:
+        - {type: SATURATION, seconds: 12, amplifier: 0}
+      items:
+        - {material: SWEET_BERRIES, amount: 12}
+      xp: 0
+    marry:
+      companion: wolf
+      items:
+        - {material: LEAD, amount: 1}
+      effects: []
+    kill:
+      entity: wolf
+      health-multiplier: 2.2
+      damage-multiplier: 1.6
+      lifetime-seconds: 240
+      items:
+        - {material: BONE, amount: 12}
+      rare-items:
+        - {material: DIAMOND, amount: 4}
+      xp: 24
+
+  ancient_city:
+    kind: event
+    name: Ancient City Echo
+    description: "Something heard you open the menu."
+    icon: ECHO_SHARD
+    pools: [hard, chaos]
+    kiss:
+      effects:
+        - {type: DARKNESS, seconds: 15, amplifier: 0}
+        - {type: NIGHT_VISION, seconds: 90, amplifier: 0}
+      items:
+        - {material: ECHO_SHARD, amount: 1}
+      xp: 0
+    marry:
+      companion: allay
+      items:
+        - {material: AMETHYST_SHARD, amount: 8}
+      effects: []
+    kill:
+      entity: warden
+      health-multiplier: 1.2
+      damage-multiplier: 1.0
+      lifetime-seconds: 300
+      items:
+        - {material: ECHO_SHARD, amount: 8}
+      rare-items:
+        - {material: NETHERITE_INGOT, amount: 2}
+      xp: 80
+
+  crimson_forest:
+    kind: event
+    name: Crimson Forest Surge
+    description: "A red tide of hostile footsteps."
+    icon: CRIMSON_FUNGUS
+    pools: [hard, chaos]
+    kiss:
+      effects:
+        - {type: FIRE_RESISTANCE, seconds: 90, amplifier: 0}
+        - {type: REGENERATION, seconds: 25, amplifier: 0}
+      items:
+        - {material: CRIMSON_FUNGUS, amount: 8}
+      xp: 0
+    marry:
+      companion: hoglin
+      items: []
+      effects: []
+    kill:
+      entity: hoglin
+      health-multiplier: 2.0
+      damage-multiplier: 1.5
+      lifetime-seconds: 240
+      items:
+        - {material: COOKED_PORKCHOP, amount: 16}
+      rare-items:
+        - {material: NETHERITE_SCRAP, amount: 2}
+      xp: 35

@@ -1,0 +1,16 @@
+name: BreadDuel
+version: 1.2.0
+main: com.breadsmp.breadduel.BreadDuelPlugin
+api-version: '1.19'
+authors: [BreadSMP]
+description: Structured 1v1 duels with safe player-state restoration.
+softdepend: [BreadPass, PlaceholderAPI, BreadRanked, WorldEdit, ProtocolLib, Packetevents]
+commands:
+  duel: {description: Start or manage a duel, usage: /duel <player|accept|deny|leave|spectate|kits>}
+permissions:
+  breadsmp.duel.request: {default: true}
+  breadsmp.duel.accept: {default: true}
+  breadsmp.duel.leave: {default: true}
+  breadsmp.duel.spectate: {default: true}
+  breadsmp.duel.admin.arena: {default: op}
+  breadsmp.duel.admin.reload: {default: op}
